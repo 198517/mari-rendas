@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  /* Colors */
+  --cream-50: #FDFBF7;
+  --cream-100: #F7F1E6;
+  --gold-200: #EADBC8;
+  --gold-500: #A67C52;
+  --charcoal-900: #2D2A26;
+  
+  /* Font Variables defined in layout.tsx mapped here if needed, 
+     but Tailwind v4 might handle them differently. 
+     Using standard css variables for custom colors helps if we were using v3, 
+     but for v4 we can use theme() or just utility classes with custom config.
+     For now, assuming Tailwind 4 (since 'latest' usually installs it or v3.4).
+     Wait, the command installed `@tailwindcss/postcss`. 
+     It is safer to use standard Tailwind 3 directives if it's v3, or v4.
+     Most 'latest' still creates a tailwind.config.ts, so it's likely v3 compatible mode.
+  */
+}
+
+@theme {
+  --color-cream-50: #FDFBF7;
+  --color-cream-100: #F7F1E6;
+  --color-gold-200: #EADBC8;
+  --color-gold-500: #A67C52;
+  --color-charcoal-900: #2D2A26;
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+body {
+  background-color: var(--color-cream-50);
+  color: var(--color-charcoal-900);
+}
