@@ -13,8 +13,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Mari Rendas Boutique",
-  description: "Rendas Renascença feitas à mão com elegância e tradição.",
+  title: "Rendas da Mariazinha - Ceará",
+  description: "Autênticas Rendas do Ceará feitas à mão. Bilro, Filé e Labirinto.",
 };
 
 export default function RootLayout({
